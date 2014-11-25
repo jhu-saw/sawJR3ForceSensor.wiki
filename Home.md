@@ -29,3 +29,22 @@ The easist way is to get cisst-saw. Turn on
 * 1 subdevice 58 channels type: COMEDI_SUBD_AI
 
 **How to create comedi device**
+JR3 offers 7 types of filters. So the first 56 of 58 channels are 7 groups of 
+8 channels. First 6 of 8 channels are valid values. 
+
+Table of filter types: 
+
+| ID | Name | Comments |
+|----|------|----------|
+| 0  | F1   |          |
+| 1  |      |          |
+| 2  |      |          |
+| 3  |      |          |
+| 4  |      |          |
+| 5  |      |          |
+| 6  |      |          |
+
+
+#### Reference
+* Put JR3 Referenc here 
+* http://www.comedi.org/doc/functionreference.html
