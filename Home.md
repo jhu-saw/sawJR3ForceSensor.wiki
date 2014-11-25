@@ -46,5 +46,5 @@ Table of filter types:
 
 
 #### Reference
-* Put JR3 Referenc here 
+* http://www.jr3.com/documents/manuals.php
 * http://www.comedi.org/doc/functionreference.html
