@@ -45,6 +45,26 @@ Table of filter types:
 | 6  |      |          |
 
 
+#### JR3 Force Sensor 
+
+**Internal Electronics**
+* Ch01: Sensor orientation, ref point (geometric center)
+* Ch02: Installation (Physical)
+* Ch03: Electrical Interface 
+  * Digital Output: RJ11/RJ45 Cable (6/8 pins) 
+  * Analog Output: DE-9P (DB9) Interface
+     * Needs to be processed with calibration matrix (provided with sensor)
+* Ch04: Calibration Matrix 
+  * Digital Output: 
+     * Calibration matrix is stored in non-volatile memory 
+     * Automatically applied
+  * Analog Output: 
+     * Calibration matrix is provided on Spec Sheet
+     * Needs manual multiply with raw readings  
+
+External Electronics 
+
+
 #### Reference
 * http://www.jr3.com/documents/manuals.php
 * http://www.comedi.org/doc/functionreference.html
