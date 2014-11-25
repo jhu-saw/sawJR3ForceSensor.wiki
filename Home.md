@@ -4,8 +4,9 @@ CISST License:
 https://github.com/jhu-cisst/cisst/blob/master/license.txt
 
 #### Hardware 
-* JR3 (Model number ?)
 * PCI Card: comes with JR3 force sensor
+* Force sensor model ??? 
+* Receiver model ???
 
 #### Driver 
 **Build**   
@@ -46,6 +47,7 @@ Table of filter types:
 
 
 #### JR3 Force Sensor 
+Cable: Identical RJ11 cable 
 
 **Internal Electronics**
 * Ch01: Sensor orientation, ref point (geometric center)
@@ -62,8 +64,15 @@ Table of filter types:
      * Calibration matrix is provided on Spec Sheet
      * Needs manual multiply with raw readings  
 
-External Electronics 
-
+**JR3 DSP based receivers**
+ * DSP 
+   * Offset removal & decoupling matrix 
+   * Digital filtering (will introduce delay: 1/f)
+ * Appendix PCI Bus
+   * 5V, 33MHz, 32-bit PCI Card 
+   * Code Download 
+      * "JR3 PCI DSP recevier's card code must be downloaded from host"
+      * This is firmware file (jr3pci.idm)
 
 #### Reference
 * http://www.jr3.com/documents/manuals.php
