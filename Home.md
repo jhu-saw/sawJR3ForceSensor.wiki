@@ -15,7 +15,6 @@ The easist way is to get cisst-saw. Turn on
 
 **Example** 
 
-
 **Supported System** 
 * Linux with Comedi 
 * QNX (Not sure check with Min)
@@ -24,7 +23,9 @@ The easist way is to get cisst-saw. Turn on
 * JR3 uses left-hand coordinate frame and US unit
 * Reported FT in SI unit 
 
-#### TODO
-* Add Xenomai Support 
-  * http://xenomai.org/analogy-general-presentation/
-* ROS Support & Example
+### Device Documentation
+* Device: comedi device 
+* Driver: _jr3_pci_, _comedi_ 
+* 1 subdevice 58 channels type: COMEDI_SUBD_AI
+
+**How to create comedi device**
