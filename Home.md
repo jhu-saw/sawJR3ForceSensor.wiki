@@ -39,15 +39,16 @@ JR3 offers 7 types of filters. So the first 56 of 58 channels are 7 groups of
 
 Table of filter types: 
 
-| ID | Name | Comments |
-|----|------|----------|
-| 0  | F1   |          |
-| 1  |      |          |
-| 2  |      |          |
-| 3  |      |          |
-| 4  |      |          |
-| 5  |      |          |
-| 6  |      |          |
+| ID | Name       | Frequency   |
+|----|------------|------------:|
+| 0  | Unfiltered |   8 kHz     |
+| 1  | Filter 1   |   500 Hz    |
+| 2  | Filter 2   |   125 Hz    |
+| 3  | Filter 3   |   31.25 Hz  |
+| 4  | Filter 4   |   7.813 Hz  |
+| 5  | Filter 5   |   1.953 Hz  |
+| 6  | Filter 6   |  0.4883 Hz  |
+
 
 
 #### JR3 Force Sensor 
