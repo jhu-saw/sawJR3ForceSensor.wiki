@@ -49,13 +49,20 @@ Table of filter types
 | 5  | Filter 5   |   1.953 Hz  |  Chan 40-47  |
 | 6  | Filter 6   |  0.4883 Hz  |  Chan 49-56  |
 
-Table of Channels 
+Table of 58 Channels 
 
 | Chan     | Data Value |
 |----------|------------|
 | 0-55     |  See above |
 | 56       |   Model No |
 | 57       | Serial No  |
+
+Table of Filter Output Data
+
+| Index |  0 | 1  | 2  | 3  | 4  | 5  | 6   | 7   |
+|------:|---:|----|----|----|----|----|-----|-----|
+| Data  | Fx | Fy | Fz | Mx | My | Mz | N/A | N/A |
+
 
 #### JR3 Force Sensor 
 Cable: Identical RJ11 cable 
@@ -76,14 +83,18 @@ Cable: Identical RJ11 cable
      * Needs manual multiply with raw readings  
 
 **JR3 DSP based receivers**
- * DSP 
+* DSP 
    * Offset removal & decoupling matrix 
    * Digital filtering (will introduce delay: 1/f)
- * Appendix PCI Bus
+* Appendix PCI Bus
    * 5V, 33MHz, 32-bit PCI Card 
    * Code Download 
       * "JR3 PCI DSP recevier's card code must be downloaded from host"
       * This is firmware file (jr3pci.idm)
+* IMPORTANT API Documentation:
+   * Data structure 
+   * Data address 
+   * Code example
 
 #### Reference
 * JR3 Manual: 
