@@ -79,5 +79,12 @@ Cable: Identical RJ11 cable
       * This is firmware file (jr3pci.idm)
 
 #### Reference
-* http://www.jr3.com/documents/manuals.php
-* http://www.comedi.org/doc/functionreference.html
+* JR3 Manual: 
+  * Force Torque Sensors with Internal Electronics
+  * JR3 DSP Based Receiver 
+  * http://www.jr3.com/documents/manuals.php
+* Comedilib Function Reference 
+  * http://www.comedi.org/doc/functionreference.html
+* Source Code 
+  * http://lxr.free-electrons.com/source/drivers/staging/comedi/drivers/jr3_pci.h
+  * http://lxr.free-electrons.com/source/drivers/staging/comedi/drivers/jr3_pci.c
