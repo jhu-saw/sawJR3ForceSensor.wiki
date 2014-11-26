@@ -43,7 +43,7 @@ Cable: Identical RJ11 cable
      * Needs to be processed with calibration matrix (provided with sensor)
 * Ch04: Calibration Matrix 
   * Digital Output: 
-     * Calibration matrix is stored in non-volatile memory 
+     * Calibration matrix is stored in non-volatile memory (EEPROM on FT sensor)
      * Automatically applied
   * Analog Output: 
      * Calibration matrix is provided on Spec Sheet
