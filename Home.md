@@ -37,19 +37,25 @@ The easist way is to get cisst-saw. Turn on
 JR3 offers 7 types of filters. So the first 56 of 58 channels are 7 groups of 
 8 channels. First 6 of 8 channels are valid values. 
 
-Table of filter types: 
+Table of filter types
 
-| ID | Name       | Frequency   |
-|----|------------|------------:|
-| 0  | Unfiltered |   8 kHz     |
-| 1  | Filter 1   |   500 Hz    |
-| 2  | Filter 2   |   125 Hz    |
-| 3  | Filter 3   |   31.25 Hz  |
-| 4  | Filter 4   |   7.813 Hz  |
-| 5  | Filter 5   |   1.953 Hz  |
-| 6  | Filter 6   |  0.4883 Hz  |
+| ID | Name       | Frequency   |  Channel No. |
+|----|------------|------------:|--------------|
+| 0  | Unfiltered |   8 kHz     |  Chan 00-07  |
+| 1  | Filter 1   |   500 Hz    |  Chan 08-15  |
+| 2  | Filter 2   |   125 Hz    |  Chan 16-23  |
+| 3  | Filter 3   |   31.25 Hz  |  Chan 24-31  |
+| 4  | Filter 4   |   7.813 Hz  |  Chan 32-39  |
+| 5  | Filter 5   |   1.953 Hz  |  Chan 40-47  |
+| 6  | Filter 6   |  0.4883 Hz  |  Chan 49-56  |
 
+Table of Channels 
 
+| Chan     | Data Value |
+|----------|------------|
+| 0-55     |  See above |
+| 56       |   Model No |
+| 57       | Serial No  |
 
 #### JR3 Force Sensor 
 Cable: Identical RJ11 cable 
