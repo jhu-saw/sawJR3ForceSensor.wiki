@@ -12,7 +12,7 @@ You still need to install comedi user library and copy JR3 DSP firmware to
 sudo apt-get install libcomedi-dev 
 
 # copy JR3 DSP firmware 
-# File: jr3pci.idm (comes with your force sensor)
+# File: jr3pci.idm (comes with your force sensor, you can also get from jr3.com)
 sudo mkdir -p /lib/firmware/comedi
 sudo cp jr3pci.idm /lib/firmware/comedi
 ```
