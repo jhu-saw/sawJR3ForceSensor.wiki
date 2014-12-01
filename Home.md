@@ -22,6 +22,8 @@ sudo cp jr3pci.idm /lib/firmware/comedi
 * PCI Card: comes with JR3 force sensor
 * Model: 67M25A-U562S
    * 67 mm diameter, 25mm thick
+   * 25 25 25 lbs 65 65 65 in-lbs
+   * English Unit
 * Receiver model:
    * DSP Receiver with PCI bus interface 
    * data communication and processing 
