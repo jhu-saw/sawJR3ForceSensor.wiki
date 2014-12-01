@@ -9,6 +9,10 @@ https://github.com/jhu-cisst/cisst/blob/master/license.txt
   * http://lxr.free-electrons.com/source/drivers/staging/comedi/drivers/jr3_pci.c?v=3.5#L613
   * See [Comedi Notes](wiki/Comedi-Notes) for more details 
 
+**Other Important Notes**   
+* JR3 uses left-hand coordinate frame and US unit (??? REALLY ???)
+* Reported FT in SI unit 
+
 ### Setup 
 The ```jr3_pci``` and ```comedi``` modules should come with kernel (Version 3.x). 
 You still need to install comedi user library and copy JR3 DSP firmware to 
@@ -44,10 +48,6 @@ The easist way is to get cisst-saw. Turn on
 
 **Supported System** 
 * Linux with Comedi Driver 
-
-**Notes** 
-* JR3 uses left-hand coordinate frame and US unit (??? REALLY ???)
-* Reported FT in SI unit 
 
 ### Reference
 * Comedilib Function Reference 
