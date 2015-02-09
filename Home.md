@@ -51,10 +51,8 @@ The easist way is to get cisst-saw. Turn on
 
 ### Coordinate Frame
 
-See _Installation manual: Force torque sensors with internal electronics_
-
-PUT IMAGES HERE
-
+![jr3](/jhu-saw/sawJR3ForceSensor/wiki/imgs/jr3_ref.png)  
+Figure: From Installation manual: Force torque sensors with internal electronics
 
 ### Reference
 * Comedilib Function Reference 
